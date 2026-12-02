@@ -36,7 +36,7 @@
     "test": "pnpm run typecheck && node --test 'test/**/*.test.ts'"
   },
   "devDependencies": {
-    "@types/node": "^22.20.6",
+    "@types/node": "^22.20.7",
     "typescript": "7.0.2"
   }
 }
