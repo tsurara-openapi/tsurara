@@ -11,7 +11,7 @@ repository = "https://github.com/tsurara-openapi/tsurara"
 
 [workspace.dependencies]
 proptest = { version = "1.12", default-features = false, features = ["std"] }
-jsonschema = "0.61.1"
+jsonschema = "0.64.1"
 tsurara-loader = { path = "crates/tsurara-loader", version = "0.1.2" }
 tsurara-sem = { path = "crates/tsurara-sem", version = "0.1.2" }
 tsurara-naming = { path = "crates/tsurara-naming", version = "0.1.2" }
