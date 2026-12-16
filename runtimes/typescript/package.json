@@ -32,8 +32,8 @@
     "test": "pnpm run typecheck && node --test 'test/**/*.test.ts'"
   },
   "devDependencies": {
-    "@tanstack/query-core": "5.108.4",
-    "@types/node": "^22.20.7",
+    "@tanstack/query-core": "5.108.7",
+    "@types/node": "^22.20.8",
     "typescript": "7.0.2",
     "valibot": "1.6.0"
   }
