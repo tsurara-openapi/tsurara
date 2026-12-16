@@ -9,7 +9,7 @@
   "devDependencies": {
     "@babel/core": "7.29.17",
     "@babel/runtime": "7.29.17",
-    "@react-native/babel-preset": "0.88.1",
+    "@react-native/babel-preset": "0.89.0",
     "abort-controller": "3.0.0",
     "babel-preset-rn075": "npm:@react-native/babel-preset@0.75.5",
     "esbuild": "0.28.2",

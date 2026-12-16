@@ -9,12 +9,12 @@
   },
   "dependencies": {
     "@acme/openapi": "workspace:*",
-    "next": "16.5.0",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/react": "19.3.3",
     "typescript": "7.0.2"
   }
