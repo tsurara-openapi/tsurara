@@ -7,14 +7,14 @@
     "test": "tsc -p tsconfig.json && node run.mjs"
   },
   "devDependencies": {
-    "@babel/core": "7.29.17",
-    "@babel/runtime": "7.29.17",
-    "@react-native/babel-preset": "0.89.0",
+    "@babel/core": "7.29.20",
+    "@babel/runtime": "7.29.20",
+    "@react-native/babel-preset": "0.89.1",
     "abort-controller": "3.0.0",
     "babel-preset-rn075": "npm:@react-native/babel-preset@0.75.5",
     "esbuild": "0.28.2",
     "hermes-compiler": "260318099.0.9",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "whatwg-fetch": "3.6.20"
   }
 }
