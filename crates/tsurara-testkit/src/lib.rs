@@ -19,7 +19,7 @@ pub fn repo_root() -> PathBuf {
 /// A TypeScript compiler to run.
 #[derive(Debug, Clone)]
 pub struct Tsc {
-    /// `7.0.2`, `5.8`: shown in failures.
+    /// `7.1.2`, `5.8`: shown in failures.
     pub label: &'static str,
     program: PathBuf,
     args: Vec<PathBuf>,
@@ -46,7 +46,7 @@ pub fn tsc_versions() -> Vec<Tsc> {
     let mut out = Vec::new();
     if let Some(program) = tsc_path() {
         out.push(Tsc {
-            label: "7.0.2",
+            label: "7.1.2",
             program,
             args: Vec::new(),
         });
@@ -76,7 +76,7 @@ pub trait Checker {
     fn check(&self, files: &[(String, String)]) -> Result<(), String>;
 }
 
-/// `tsc --noEmit` with every installed TypeScript version (7.0.2 and 5.8).
+/// `tsc --noEmit` with every installed TypeScript version (7.1.2 and 5.8).
 #[derive(Debug, Clone, Default)]
 pub struct TypeScriptChecker {
     pub options: TsOptions,
@@ -143,7 +143,7 @@ pub fn tsc_versions_or_skip() -> Vec<Tsc> {
     let versions = tsc_versions();
     if required("typescript") && versions.len() < 2 {
         panic!(
-            "tsc 7.0.2 and 5.8 are required but only {:?} were found; run `pnpm install`",
+            "tsc 7.1.2 and 5.8 are required but only {:?} were found; run `pnpm install`",
             versions.iter().map(|t| t.label).collect::<Vec<_>>()
         );
     }
@@ -317,7 +317,7 @@ pub fn tsc_check_in(
 }
 
 /// Fails, printing the errors and the output location, unless tsc passes.
-/// Runs every installed compiler (7.0.2 and 5.8).
+/// Runs every installed compiler (7.1.2 and 5.8).
 pub fn assert_tsc_passes(files: &[(String, String)], options: &TsOptions) {
     let checker = TypeScriptChecker {
         options: options.clone(),

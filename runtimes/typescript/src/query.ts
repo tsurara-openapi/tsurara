@@ -9,12 +9,7 @@
  * a credential; it is part of every query key and is sent to the browser with dehydrated state.
  */
 export type QueryScope =
-  | string
-  | number
-  | boolean
-  | null
-  | readonly QueryScope[]
-  | { readonly [key: string]: QueryScope };
+  string | number | boolean | null | readonly QueryScope[] | { readonly [key: string]: QueryScope };
 
 /**
  * The first element of a scoped query key: `[{ scope }, operationId, data]`. The scope is `unknown`
