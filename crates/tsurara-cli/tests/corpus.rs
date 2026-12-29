@@ -1,6 +1,6 @@
 //! Corpus tests (design.md 13.1): generates from the edge-case definitions in
 //! `corpus/edge-cases` and from the real-world definitions in `corpus/sources.json`, with the `tsurara`
-//! binary, and passes the output through every language's checker: `tsc` (7.0.2 and 5.8) with each
+//! binary, and passes the output through every language's checker: `tsc` (7.1.2 and 5.8) with each
 //! tsconfig of the matrix in design.md chapter 13, pyright, `cargo clippy`, and gofmt, go vet and
 //! go build.
 //!

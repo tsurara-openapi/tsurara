@@ -167,7 +167,7 @@ jobs:
       - run: uv run --directory packages/plugin-python pytest
       - run: node_modules/.bin/pyright -p packages/plugin-python
 
-  # The edge cases (corpus/edge-cases) through tsc (the tsconfig matrix, 7.0.2 and 5.8), pyright,
+  # The edge cases (corpus/edge-cases) through tsc (the tsconfig matrix, 7.1.2 and 5.8), pyright,
   # gofmt, go vet and go build, and cargo clippy (design.md 13.1), and random definitions.
   corpus:
     needs: changes

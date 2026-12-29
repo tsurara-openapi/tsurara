@@ -14,7 +14,7 @@ tsurara generates TypeScript types and per-operation API call functions from Ope
 
 Toolchain versions are pinned in `mise.toml` (Rust, Node, pnpm, Python, uv, Go). Run tools through mise (`mise exec -- cargo ...`): a `cargo` or `node` elsewhere on `PATH` may be another version. MSRV is 1.85 and is checked separately in CI, so do not use newer std APIs or language features.
 
-Run `pnpm install` at the repo root first. The Rust tests that type-check generated code run `node_modules/.bin/tsc` (TypeScript 7.0.2) and the minimum supported TypeScript 5.8 (`node_modules/typescript58`), and are silently skipped without them (`TSURARA_REQUIRE_CHECKERS=typescript,python,rust,go` makes them fail instead, as in CI; the variable lists languages whose checkers must run, `python` needs pyright and Python 3.11 or later, `rust` needs cargo, and `go` needs Go from `mise.toml`). `tests/type_stripping.rs` runs generated code with Node type stripping and needs Node 22.18 or later (`TSURARA_REQUIRE_NODE=1` makes it mandatory).
+Run `pnpm install` at the repo root first. The Rust tests that type-check generated code run `node_modules/.bin/tsc` (TypeScript 7.1.2) and the minimum supported TypeScript 5.8 (`node_modules/typescript58`), and are silently skipped without them (`TSURARA_REQUIRE_CHECKERS=typescript,python,rust,go` makes them fail instead, as in CI; the variable lists languages whose checkers must run, `python` needs pyright and Python 3.11 or later, `rust` needs cargo, and `go` needs Go from `mise.toml`). `tests/type_stripping.rs` runs generated code with Node type stripping and needs Node 22.18 or later (`TSURARA_REQUIRE_NODE=1` makes it mandatory).
 
 Rust (what CI runs):
 

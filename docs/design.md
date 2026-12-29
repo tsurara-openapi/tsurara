@@ -860,7 +860,7 @@ The other SDKs speak the same session: `tsurara-plugin` for Python (`packages/pl
 | OpenAI | openai/openai-openapi | discriminator, sequential formats (`text/event-stream`), multipart |
 | Edge cases | Written in this repository | Cycles, reserved words, unusual property names, each discriminator pattern |
 
-Sources are pinned to a commit hash or tag and checked by sha256 (`corpus/sources.json`): GitHub in both its 3.0 and 3.1 descriptions, Stripe, Kubernetes (Swagger 2.0), OpenAI (3.1), and Petstore 2.0. `pnpm corpus:fetch` downloads them into `target/corpus`, and `crates/tsurara-cli/tests/corpus.rs` generates each with the `tsurara` binary in every language, checking the TypeScript output with the tsconfig matrix on TypeScript 7.0.2 and 5.8 and the Python output with pyright. The edge cases are in `corpus/edge-cases`; each bug found in a real-world definition gets one there, so that it is checked without the download. A reference that does not resolve fails the test, because in these definitions it is a bug in tsurara.
+Sources are pinned to a commit hash or tag and checked by sha256 (`corpus/sources.json`): GitHub in both its 3.0 and 3.1 descriptions, Stripe, Kubernetes (Swagger 2.0), OpenAI (3.1), and Petstore 2.0. `pnpm corpus:fetch` downloads them into `target/corpus`, and `crates/tsurara-cli/tests/corpus.rs` generates each with the `tsurara` binary in every language, checking the TypeScript output with the tsconfig matrix on TypeScript 7.1.2 and 5.8 and the Python output with pyright. The edge cases are in `corpus/edge-cases`; each bug found in a real-world definition gets one there, so that it is checked without the download. A reference that does not resolve fails the test, because in these definitions it is a bug in tsurara.
 
 ## 14. Stability and versioning
 
@@ -931,7 +931,7 @@ Validation responsibilities are divided as follows. tsurara generates types and 
 
 | Target | Minimum version | Reason |
 |---|---|---|
-| TypeScript | 5.8 | The version that introduced `erasableSyntaxOnly`. Development uses 7.0.2; CI type-checks with both |
+| TypeScript | 5.8 | The version that introduced `erasableSyntaxOnly`. Development uses 7.1.2; CI type-checks with both |
 | Node | 22 | Node 20 support ended in April 2026. Running generated code directly with type stripping requires 22.18 or later |
 | Rust (building the generator) | 1.85 | Uses edition 2024 |
 | Python (generated code and `tsurara-client`) | 3.11 | 18.15, Q2 |
