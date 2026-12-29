@@ -8,25 +8,11 @@ export const OPERATION_DEF_VERSION = 1;
  * `jsonLines` and `jsonSeq` read JSON Lines and JSON text sequences into an async iterable of values.
  */
 export type ParseAs =
-  | 'json'
-  | 'text'
-  | 'blob'
-  | 'stream'
-  | 'events'
-  | 'jsonLines'
-  | 'jsonSeq'
-  | 'none'
-  | 'auto';
+  'json' | 'text' | 'blob' | 'stream' | 'events' | 'jsonLines' | 'jsonSeq' | 'none' | 'auto';
 
 /** OpenAPI parameter style. */
 export type ParamStyle =
-  | 'simple'
-  | 'label'
-  | 'matrix'
-  | 'form'
-  | 'spaceDelimited'
-  | 'pipeDelimited'
-  | 'deepObject';
+  'simple' | 'label' | 'matrix' | 'form' | 'spaceDelimited' | 'pipeDelimited' | 'deepObject';
 
 export type ParamDef = {
   readonly style?: ParamStyle;
